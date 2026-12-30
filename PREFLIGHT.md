@@ -83,6 +83,6 @@ Want to take one of these? Say so in [#1567](https://github.com/TorchIO-project/
 
 ## How this was checked
 
-AI tools read the code, ran the CPU checks and helped write this page. The environment was Python 3.13.5 and PyTorch 2.14.0 on Linux. Not covered: macOS, Windows, most of plotting, and the security report in #1552.
+The environment was Python 3.13.5 and PyTorch 2.14.0 on Linux. Not covered: macOS, Windows, most of plotting, and the security report in #1552.
 
 If something here is intended behaviour, please tell me and I'll correct it.
