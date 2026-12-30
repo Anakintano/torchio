@@ -60,7 +60,7 @@ These come from reading the code. Some may turn out to be fine.
 - [ ] A transform when the images of one subject are on different devices
 - [ ] Speed of the `"otsu"` fill value, `Noise` and `HistogramStandardization`, which do some work on the CPU
 
-## Possibly ready for 2.0.0 when
+## Ready for 2.0.0 when
 
 - [ ] The blockers are fixed or knowingly deferred, each with a test
 - [ ] The faults in the triage are fixed, and its ready pull requests are merged
@@ -83,6 +83,8 @@ Want to take one of these? Say so in [#1567](https://github.com/TorchIO-project/
 
 ## How this was checked
 
-The environment was Python 3.13.5 and PyTorch 2.14.0 on Linux. Not covered: macOS, Windows, most of plotting, and the security report in #1552.
+ The environment was Python 3.13.5 and PyTorch 2.14.0 on Linux. Not covered: macOS, Windows, most of plotting, and the security report in #1552.
 
 If something here is intended behaviour, please tell me and I'll correct it.
+
+Claude have helped in some of this work .
