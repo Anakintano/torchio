@@ -29,7 +29,7 @@ AI agents reproduced each fault on a CPU. Most still need a second check. "Redes
 |---|---|---|---|---|
 | 1 | `ScalarImage(sitk_image)` | Axes are swapped and world coordinates are wrong | yes | [#1586](https://github.com/TorchIO-project/torchio/issues/1586), fix in #1587 |
 | 2 | `image.to(torch.int16)` | The affine is rounded too: 0.7 mm spacing becomes 0 | no | next |
-| 3 | Undoing `RemapLabels` after merging labels | `[1, 2, 3]` comes back as `[3, 3, 3]` | yes | #1588, fix in #1589 (@SID-6921) |
+| 3 | Undoing `RemapLabels` after merging labels | `[1, 2, 3]` comes back as `[3, 3, 3]` | yes | Done: #1588, fix in #1589 by @SID-6921 (not merged yet) |
 | 4 | `Compose(p=...)` | `p` is ignored, so `p=0` still applies the transforms | yes | to report |
 | 5 | `BiasField` on a batch of integer images | Values are cut to integers, and undoing it doesn't restore the image | no | to report |
 | 6 | `HistogramStandardization` on integer images | Fractions are cut off | no | to report |
@@ -37,7 +37,7 @@ AI agents reproduced each fault on a CPU. Most still need a second check. "Redes
 | 8 | `Ghosting` with default `restore` | The centre of k-space isn't restored, so the image gets darker ([#1196](https://github.com/TorchIO-project/torchio/issues/1196) again) | no | to report |
 | 9 | `GridSampler` with padding, then `PatchAggregator` | The original shape can't be rebuilt, and an error is raised | no | to report |
 | 10 | `Queue` in a `DataLoader` with several workers | Every patch comes out once per worker, with no warning | no | to report |
-| 11 | `WeightedSampler` and `LabelSampler` | Fail above 2²⁴ voxels, for example 256 × 256 × 257 | no | to report |
+| 11 | `WeightedSampler` and `LabelSampler` | Fail above 2²⁴ voxels, for example 256 × 256 × 257 | no | Done: fix in #1591 by @aarav-agarwal331 (not merged yet) |
 
 ## Before a release candidate
 
